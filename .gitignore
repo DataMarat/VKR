@@ -1,0 +1,91 @@
+# =========================
+# Secrets / env
+# =========================
+.env
+.env.*
+!.env.example
+services/ml/artifacts/runs/
+
+# =========================
+# Python / Django
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Django artifacts
+*.log
+local_settings.py
+db.sqlite3
+media/
+
+# Virtualenvs
+.venv/
+venv/
+ENV/
+env/
+env-web/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# =========================
+# Java / Spring
+# =========================
+services/engine/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Gradle
+.gradle/
+**/build/
+
+# IntelliJ IDEA
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+# =========================
+# Node
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Docker / Compose volumes
+# =========================
+# (named volumes are not in repo; keep just in case)
+docker-data/
